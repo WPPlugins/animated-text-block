@@ -2,19 +2,19 @@
 /**
  * Plugin Name: Animated Text Block - Gutenberg Block
  * Description: Apply animation on any text.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
  * License URI: https://www.gnu.org/licenses/gpl-3.0.txt
- * Text Domain: animated-text-block
+ * Text Domain: animated-text
  */
 
 // ABS PATH
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'ATB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.0' );
+define( 'ATB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.1' );
 define( 'ATB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Generate Styles
@@ -60,33 +60,20 @@ class ATBAnimatedTextBlock{
     }
 
     function register() {
-        wp_register_script( 'atbEditorScript', plugins_url( 'dist/editor.js', __FILE__ ), [ 'wp-blob', 'wp-block-editor', 'wp-blocks', 'wp-components', 'wp-compose', 'wp-data', 'wp-element', 'wp-html-entities', 'wp-i18n', 'wp-rich-text', 'textillate' ], ATB_PLUGIN_VERSION, false ); // Backend Script
-        wp_register_style( 'atbEditorStyle', plugins_url( 'dist/editor.css', __FILE__ ), [ 'wp-edit-blocks' ], ATB_PLUGIN_VERSION ); // Backend Style
-        wp_register_script( 'atbScript', plugins_url( 'dist/script.js', __FILE__ ), [ 'textillate' ], ATB_PLUGIN_VERSION, true ); // Frontend Script
-        wp_register_style( 'atbStyle', plugins_url( 'dist/style.css', __FILE__ ), [ 'wp-editor' ], ATB_PLUGIN_VERSION ); // Both Style
+        wp_register_style( 'atb-animated-text-editor-style', plugins_url( 'dist/editor.css', __FILE__ ), [ 'wp-edit-blocks' ], ATB_PLUGIN_VERSION ); // Backend Style
+        wp_register_style( 'atb-animated-text-style', plugins_url( 'dist/style.css', __FILE__ ), [ 'wp-editor' ], ATB_PLUGIN_VERSION ); // Both Style
 
-        register_block_type( 'atb/animated-text', [
-            'editor_script' => 'atbEditorScript',
-            'editor_style'  => 'atbEditorStyle',
-            'script'        => 'atbScript',
-            'style'         => 'atbStyle',
-            'render_callback' => [$this, 'render']
+        register_block_type( __DIR__, [
+            'editor_style'      => 'atb-animated-text-editor-style',
+            'style'             => 'atb-animated-text-style',
+            'render_callback'   => [$this, 'render']
         ] ); // Register Block
 
-        wp_set_script_translations( 'atbEditorScript', 'animated-text-block', plugin_dir_path( __FILE__ ) . 'languages' ); // Translate
+        wp_set_script_translations( 'atb-animated-text-editor-script', 'animated-text', plugin_dir_path( __FILE__ ) . 'languages' ); // Translate
     }
 
     function render( $attributes ){
         extract( $attributes );
-        $align = $align ?? '';
-        $cId = $cId ?? '';
-        $textAlign = $textAlign ?? 'center';
-        $background = $background ?? [ 'color' => '#0000' ];
-        $content = $content ?? 'Animated text for animation';
-        $typography = $typography ?? [ 'fontSize' => 22 ];
-        $color = $color ?? '#333';
-        $padding = $padding ?? [ 'vertical' => '15px', 'horizontal' => '15px' ];
-        $border = $border ?? [ 'radius' => '50%' ];
 
         $animatedTextStyle = new ATBStyleGenerator(); // Generate Styles
         $animatedTextStyle::addStyle( "#atbAnimatedText-$cId .atbAnimatedText", [
