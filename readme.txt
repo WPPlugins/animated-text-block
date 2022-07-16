@@ -1,19 +1,19 @@
-=== Animated Text Block - Gutenberg Animated Text Block ===
+=== Animated Text Block - Apply animation on any text. ===
 Contributors: abuhayat, charlescormier
 Donate link: https://gum.co/wpdonate/
 Tags: block, animated text, text animation, text animated, Gutenberg block
 Requires at least: 5.0+
-Tested up to: 5.9.1
-Stable tag: 1.0.2
+Tested up to: 6.0
+Stable tag: 1.0.3
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Short Description
+Display text or paragraph as animation.
 
 == Description ==
 
-Large Description
+Display text or paragraph as animation.
 
 
 **[Demos](https://bblockswp.com/demo/animated-text/)**
@@ -92,7 +92,7 @@ You can use unlimited times as you want.
 
 = Where can I get support? =
 
-You can post your questions on the [support forum here](https://wordpress.org/support/plugin/block-directory/)
+You can post your questions on the [support forum here](https://wordpress.org/support/plugin/animated-text-block/)
 
 
 == Screenshots ==
@@ -102,6 +102,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.0.3 =
+* Reduce PHP Code
+* Performance Improvement
 
 = 1.0.2 =
 * Reduce PHP Code
@@ -114,6 +118,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+* Reduce PHP Code
+* Performance Improvement
 
 = 1.0.2 =
 * Reduce PHP Code

@@ -1,4 +1,4 @@
 <?php return [
-	'dependencies' => [ 'textillate' ],
+	'dependencies' => [ 'wp-element', 'textillate' ],
 	'version' => ATB_PLUGIN_VERSION
 ];
