@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Animated Text Block
  * Description: Apply animation on any text.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: bPlugins LLC
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'ATB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.3' );
+define( 'ATB_PLUGIN_VERSION', isset($_SERVER['HTTP_HOST']) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.4' );
 define( 'ATB_ASSETS_DIR', plugin_dir_url( __FILE__ ) . 'assets/' );
 
 // Animated Text Block
@@ -45,8 +45,11 @@ class ATBAnimatedTextBlock{
 	function render( $attributes ){
 		extract( $attributes );
 
+		$className = $className ?? '';
+		$atbBlockClassName = 'wp-block-atb-animated-text ' . $className . ' align' . $align;
+
 		ob_start(); ?>
-		<div class='wp-block-atb-animated-text <?php echo 'align' . esc_attr( $align ); ?>' id='atbAnimatedText-<?php echo esc_attr( $cId ) ?>' data-attributes='<?php echo esc_attr( wp_json_encode( $attributes ) ); ?>'></div>
+		<div class='<?php echo esc_attr( $atbBlockClassName ); ?>' id='atbAnimatedText-<?php echo esc_attr( $cId ) ?>' data-attributes='<?php echo esc_attr( wp_json_encode( $attributes ) ); ?>'></div>
 
 		<?php return ob_get_clean();
 	} // Render
