@@ -2,9 +2,9 @@
 Contributors: abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, animated text, text animation, text animated, Gutenberg block
-Requires at least: 5.0+
-Tested up to: 6.2
-Stable tag: 1.0.4
+Requires at least: 5.3+
+Tested up to: 6.3
+Stable tag: 1.0.5
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -16,7 +16,7 @@ Display text or paragraph as animation.
 Display text or paragraph as animation.
 
 
-**[Demos](https://bblockswp.com/demo/animated-text/)**
+**[Demos](https://bblockswp.com/demo/animated-text)**
 
 
 = Features =
@@ -24,9 +24,9 @@ Display text or paragraph as animation.
 
 
 = How to use =
-- First install the Animated Text Block plugin
-- Add the Animated Text block from the block category called "Widgets" in Gutenberg editor.
-- You can change block settings from the right side settings sidebar.
+- First, install the Animated Text Block plugin
+- Add the Animated Text block from the block category called "Widgets" in the Gutenberg editor.
+- You can change block settings from the right-side settings sidebar.
 - Enjoy!
 
 * For Installation help click on Installation Tab
@@ -103,6 +103,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
+= 1.0.5 =
+* Performance Improvements
+
 = 1.0.4 =
 * Add translate feature
 
@@ -121,6 +124,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.5 =
+* Performance Improvements
 
 = 1.0.4 =
 * Add translate feature
