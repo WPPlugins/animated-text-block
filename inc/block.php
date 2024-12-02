@@ -18,6 +18,8 @@ class ATBAnimatedText{
 			'editor_style'		=> 'atb-animated-text-editor-style',
 			'render_callback'	=> [$this, 'render']
 		] ); // Register Block
+		
+		wp_set_script_translations( 'atb-animated-text-editor-script', 'animated-text', ATB_DIR_PATH . 'languages' ); // Translate
 	}
 
 	function render( $attributes ){
@@ -25,6 +27,7 @@ class ATBAnimatedText{
 
 		wp_enqueue_style( 'atb-animated-text-style' );
 		wp_enqueue_script( 'atb-animated-text-script', ATB_DIR_URL . 'dist/script.js', [ 'react', 'react-dom', 'textillate' ], ATB_VERSION, true );
+		wp_set_script_translations( 'atb-animated-text-script', 'animated-text', ATB_DIR_PATH . 'languages' ); // Translate
 
 		$className = $className ?? '';
 		$blockClassName = "wp-block-atb-animated-text $className align$align";

@@ -1,10 +1,10 @@
 === Animated Text Block - Apply animation on any text. ===
-Contributors: abuhayat, charlescormier
+Contributors: bplugins, abuhayat, charlescormier
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, animated text, text animation, text animated, Gutenberg block
-Requires at least: 5.3+
-Tested up to: 6.3
-Stable tag: 1.0.5
+Requires at least: 6.2+
+Tested up to: 6.7.1
+Stable tag: 1.0.6
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -20,7 +20,11 @@ Display text or paragraph as animation.
 
 
 = Features =
-- **Fully Customizable**: All the options you need to arrange the showcase to your liking are available here.
+- **Loop**: Enable/Disable loop for the animation.
+- **Animate in**: Apply animate effect in character or word.
+- **In Effect**: Apply effect when content enters the view.
+- **Our Effect**: Apply effect when content is out from the view.
+- **Style**: Apply the style for text. Such as Background, Typography, Color, Padding, and Border.
 
 
 = How to use =
@@ -33,15 +37,15 @@ Display text or paragraph as animation.
 
 
 = Feedback =
-- Liked that plugin? Hate it? Want a new feature? [Send me some feedback](mailto:support@bplugins.com 'Send feedback')
+- Did you like this plugin? Dislike it? Do you have a feature request? [Please share your feedback with us](mailto:support@bplugins.com 'Send feedback')
 
 
-= ⭐ Check out the Parent Plugin of this plugin- =
+### ⭐ Check out the Parent Plugin of this plugin-
 
-🔥 **[b Blocks](https://bblockswp.com/)** – Best gutenberg blocks collections for WordPress.
+🔥 **[B Blocks](https://bblockswp.com)** – Best gutenberg blocks collections for WordPress.
 
 
-= ⭐ Check out our other WordPress Plugins- =
+### ⭐ Check out our other WordPress Plugins-
 
 🔥 **[Html5 Audio Player](https://bplugins.com/products/html5-audio-player)** – Best audio player plugin for WordPress.
 
@@ -49,9 +53,11 @@ Display text or paragraph as animation.
 
 🔥 **[PDF Poster](https://bplugins.com/products/pdf-poster)** – A fully-featured PDF Viewer Plugin for WordPress.
 
-🔥 **[StreamCast](https://bplugins.com/products/streamcast-radio-player)** – A fully-featured Radio Player Plugin for WordPress.
+🔥 **[Document Embedder](https://bplugins.com/products/document-embedder)** – Best WordPress Document Embedder Plugin.
 
 🔥 **[3D Viewer](https://bplugins.com/products/3d-viewer)** – Display interactive 3D models on the webs.
+
+🔥 **[Advanced Post Block](https://bplugins.com/products/advanced-post-block)** – Best Post Display Plugin for WordPress.
 
 
 == Installation ==
@@ -103,27 +109,8 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 == Changelog ==
 
-= 1.0.5 =
-* Performance Improvements
-
-= 1.0.4 =
-* Add translate feature
-
-= 1.0.3 =
-* Reduce PHP Code
-* Performance Improvement
-
-= 1.0.2 =
-* Reduce PHP Code
-
-= 1.0.1 =
-* performance improvement
-
-= 1.0.0 =
-* Initial Release
-
-
-== Upgrade Notice ==
+= 1.0.6 =
+* Animation starts when visible
 
 = 1.0.5 =
 * Performance Improvements
