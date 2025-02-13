@@ -1,411 +1,287 @@
-# Copyright (C) 2023 bPlugins LLC
+# Copyright (C) 2025 bPlugins
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Animated Text Block 1.0.6\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/animated-text-block\n"
+"Project-Id-Version: Animated Text Block 1.0.7\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/animated-text-block-pro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2023-08-13T03:38:34+00:00\n"
+"POT-Creation-Date: 2025-02-13T06:03:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.6.0\n"
+"X-Generator: WP-CLI 2.10.0\n"
 "X-Domain: animated-text\n"
 
 #. Plugin Name of the plugin
+#: D:\Ampps\www\wordpress1\wp-content\plugins\animated-text-block-pro\plugin.php
 msgid "Animated Text Block"
 msgstr ""
 
 #. Description of the plugin
+#: D:\Ampps\www\wordpress1\wp-content\plugins\animated-text-block-pro\plugin.php
 msgid "Apply animation on any text."
 msgstr ""
 
 #. Author of the plugin
-msgid "bPlugins LLC"
+#: D:\Ampps\www\wordpress1\wp-content\plugins\animated-text-block-pro\plugin.php
+msgid "bPlugins"
 msgstr ""
 
 #. Author URI of the plugin
-msgid "http://bplugins.com"
+#: D:\Ampps\www\wordpress1\wp-content\plugins\animated-text-block-pro\plugin.php
+msgid "https://bplugins.com"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6317
+#: build/admin-help.js:1
 msgid "General"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6318
+#: build/admin-help.js:1
 msgid "Style"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6322
+#: build/admin-help.js:1
 msgid "Char"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6323
+#: build/admin-help.js:1
 msgid "Word"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6327
+#: build/admin-help.js:1
 msgid "Flash"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6328
+#: build/admin-help.js:1
 msgid "Bounce"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6329
+#: build/admin-help.js:1
 msgid "Shake"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6330
+#: build/admin-help.js:1
 msgid "Tada"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6331
+#: build/admin-help.js:1
 msgid "Swing"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6332
+#: build/admin-help.js:1
 msgid "Wobble"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6333
+#: build/admin-help.js:1
 msgid "Pulse"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6334
+#: build/admin-help.js:1
 msgid "Flip"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6338
+#: build/admin-help.js:1
 msgid "Fade In"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6339
+#: build/admin-help.js:1
 msgid "Flip In X"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6340
+#: build/admin-help.js:1
 msgid "Flip In Y"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6341
+#: build/admin-help.js:1
 msgid "Fade In Up"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6342
+#: build/admin-help.js:1
 msgid "Fade In Down"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6343
+#: build/admin-help.js:1
 msgid "Fade In Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6344
+#: build/admin-help.js:1
 msgid "Fade In Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6345
+#: build/admin-help.js:1
 msgid "Fade In Up Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6346
+#: build/admin-help.js:1
 msgid "Fade In Down Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6347
+#: build/admin-help.js:1
 msgid "Fade In Left Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6348
+#: build/admin-help.js:1
 msgid "Fade In Right Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6349
+#: build/admin-help.js:1
 msgid "Bounce In"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6350
+#: build/admin-help.js:1
 msgid "Bounce In Up"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6351
+#: build/admin-help.js:1
 msgid "Bounce In Down"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6352
+#: build/admin-help.js:1
 msgid "Bounce In Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6353
+#: build/admin-help.js:1
 msgid "Bounce In Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6354
+#: build/admin-help.js:1
 msgid "Rotate In"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6355
+#: build/admin-help.js:1
 msgid "Rotate In Up Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6356
+#: build/admin-help.js:1
 msgid "Rotate In Up Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6357
+#: build/admin-help.js:1
 msgid "Rotate In Down Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6358
+#: build/admin-help.js:1
 msgid "Rotate In Down Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6359
+#: build/admin-help.js:1
 msgid "Roll In"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6363
+#: build/admin-help.js:1
 msgid "Fade Out"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6364
+#: build/admin-help.js:1
 msgid "Flip Out X"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6365
+#: build/admin-help.js:1
 msgid "Flip Out Y"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6366
+#: build/admin-help.js:1
 msgid "Fade Out Up"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6367
+#: build/admin-help.js:1
 msgid "Fade Out Down"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6368
+#: build/admin-help.js:1
 msgid "Fade Out Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6369
+#: build/admin-help.js:1
 msgid "Fade Out Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6370
+#: build/admin-help.js:1
 msgid "Fade Out Up Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6371
+#: build/admin-help.js:1
 msgid "Fade Out Down Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6372
+#: build/admin-help.js:1
 msgid "Fade Out Left Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6373
+#: build/admin-help.js:1
 msgid "Fade Out Right Big"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6374
+#: build/admin-help.js:1
 msgid "Bounce Out"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6375
+#: build/admin-help.js:1
 msgid "Bounce Out Up"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6376
+#: build/admin-help.js:1
 msgid "Bounce Out Down"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6377
+#: build/admin-help.js:1
 msgid "Bounce Out Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6378
+#: build/admin-help.js:1
 msgid "Bounce Out Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6379
+#: build/admin-help.js:1
 msgid "Rotate Out"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6380
+#: build/admin-help.js:1
 msgid "Rotate Out Up Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6381
+#: build/admin-help.js:1
 msgid "Rotate Out Up Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6382
+#: build/admin-help.js:1
 msgid "Rotate Out Down Left"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6383
+#: build/admin-help.js:1
 msgid "Rotate Out Down Right"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6384
+#: build/admin-help.js:1
 msgid "Hinge"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6385
+#: build/admin-help.js:1
 msgid "Roll Out"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6389
+#: build/admin-help.js:1
 msgid "Default"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6390
+#: build/admin-help.js:1
 msgid "Sync"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6391
+#: build/admin-help.js:1
 msgid "Shuffle"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6392
+#: build/admin-help.js:1
 msgid "Reverse"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6418
-msgid "Animated Text Settings"
+#: build/admin-help.js:1
+msgid "Wave"
 msgstr ""
 
-#: dist/editor.js:1
-#: dist/editor.js:6419
-msgid "Animate text:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6422
-msgid "Loop"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6423
-msgid "Loop will not work instantly in editor! you have to refresh the page."
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6426
-msgid "Animate in:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6431
-msgid "In Effect:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6436
-msgid "In Sequence:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6442
-msgid "Out Effect:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6447
-msgid "Out Sequence:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6456
-msgid "Animated Text"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6457
-msgid "Background:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6459
-msgid "Typography:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6461
-msgid "Color:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6463
-msgid "Padding:"
-msgstr ""
-
-#: dist/editor.js:1
-#: dist/editor.js:6465
-msgid "Border:"
+#: build/admin-help.js:1
+msgid "Glitch"
 msgstr ""
