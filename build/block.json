@@ -164,7 +164,8 @@
   "editorScript": [
     "file:./index.js",
     "textillate",
-    "wp-api"
+    "wp-api",
+    "wp-api-request"
   ],
   "editorStyle": "file:./index.css",
   "style": [
