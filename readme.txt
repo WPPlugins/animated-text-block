@@ -1,19 +1,19 @@
 === Animated Text Block ===
 Contributors: bplugins, abuhayat, charlescormier, noornabi2, freemius
 Donate link: https://www.buymeacoffee.com/abuhayat
-Tags: text animattion block, animated text, text animation, text animated, Gutenberg block
+Tags: block, animated text, text animation, text animated, Gutenberg block
 Requires at least: 6.5+
 Tested up to: 6.7.2
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Animated Text Block – Add dynamic, customizable text animations to your WordPress site with ease.
+Animated Text Block – Add dynamic, customizable text smooth animations to your WordPress site with ease.
 
 == Description ==
 
-Animated Text Block is a dynamic and customizable plugin that brings your website content to stunning text animations. Easily create eye-catching headlines or dynamic messages with powerful animation controls, multiple themes, and unique effects. Perfect for grabbing attention and enhancing user engagement on your WordPress site.
+Animated Text Block is a dynamic and customizable plugin that brings your website content to life with stunning text animations. Easily create eye-catching headlines or more contents, catchy slogans, or dynamic messages with powerful animation controls, multiple themes, and unique effects. Perfect for grabbing attention and enhancing user engagement on your WordPress site.
 
 
 👉[Plugin Demo](https://bblockswp.com/demo/animated-text) | [Get Pro Version](http://bplugins.com/products/animated-text-block/#pricing)👈
@@ -22,7 +22,7 @@ Animated Text Block is a dynamic and customizable plugin that brings your websit
 = Features =
 - **Loop**: Enable/Disable loop for the animation.
 - **Animate in**: Apply animate effect in character or word.
-- **In Effect**: Apply effect when contents enters the view.
+- **In Effect**: Apply effect when content enters the view.
 - **Our Effect**: Apply effect when content is out from the view.
 - **Style**: Apply the style for text. Such as Background, Typography, Color, Padding, and Border.
 
@@ -44,7 +44,7 @@ Animated Text Block is a dynamic and customizable plugin that brings your websit
 - **✔Animation Effects**: Access premium animation styles for stunning visuals.
 - **✔Random Color**: Apply randomized colors for a vibrant animated text look.
 - **✔More Layouts & Effects**:  Get exclusive text layouts and stunning effects for creative designs.
-- **✔Priority Support**: Get fast and dedicated support for any issues or plugins related questions.
+- **✔Priority Support**: Get fast and dedicated support for any issues or questions.
 - **✔Updates**:  Stay ahead with new features and improvements in every update.
 
 
@@ -139,6 +139,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.1.2 - 18 Jun 25 =
+* Updated freemius sdk
 
 = 1.1.1 - 3 March 25 =
 * Updated freemius sdk
