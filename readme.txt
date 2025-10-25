@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: text block, animated text, text animation, text animation, animation text block
 Requires at least: 6.5+
 Tested up to: 6.7.2
-Stable tag: 1.1.4
+Stable tag: 1.1.5
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -13,7 +13,7 @@ Animated Text Block – Add dynamic, customizable text animations to your WordPr
 
 == Description ==
 
-Animated Text Block is a dynamic and customizable plugin that brings to your website contents to life with stunning text animations. Easily create eye-catching headlines, catchy slogans, or dynamic messages with powerful animation controls, multiple themes, and unique effects. Perfect for grabbing attention and enhancing user engagement on your WordPress site.
+Animated Text Block is a dynamic and customizable plugin that brings to your website content to life with stunning text animations. Easily create eye-catching headlines, catchy slogans, or dynamic messages with powerful animation controls, multiple themes, and unique effects. Perfect for grabbing attention and enhancing user engagement on your WordPress site.
 
 
 👉[Plugin Demo](https://bblockswp.com/demo/animated-text) | [Get Pro Version](http://bplugins.com/products/animated-text-block/#pricing)👈
@@ -139,6 +139,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.1.5 - 25 Oct 25 =
+* CSS issue fixed
 
 = 1.1.4 - 15 Oct 25 =
 * Added a modern dashboard
