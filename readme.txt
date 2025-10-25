@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: text block, animated text, text animation, text animation, animation text block
 Requires at least: 6.5+
 Tested up to: 6.7.2
-Stable tag: 1.1.3
+Stable tag: 1.1.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -139,6 +139,10 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.1.4 - 15 Oct 25 =
+* Added a modern dashboard
+* Updated freemius sdk
 
 = 1.1.3 - 25 July 25 =
 * Updated freemius sdk
