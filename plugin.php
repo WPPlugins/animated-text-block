@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Animated Text Block
  * Description: Apply animation on any text.
- * Version: 1.1.5
+ * Version: 1.1.6
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -18,7 +18,7 @@ if ( !defined( 'ABSPATH' ) ) {
 if ( function_exists( 'atb_fs' ) ) {
     atb_fs()->set_basename( false, __FILE__ );
 } else {
-    define( 'ATB_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.5' ) );
+    define( 'ATB_VERSION', ( isset( $_SERVER['HTTP_HOST'] ) && 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.1.6' ) );
     define( 'ATB_DIR_URL', plugin_dir_url( __FILE__ ) );
     define( 'ATB_DIR_PATH', plugin_dir_path( __FILE__ ) );
     define( 'ATB_HAS_FREE', 'animated-text-block/plugin.php' === plugin_basename( __FILE__ ) );
@@ -238,14 +238,14 @@ if ( function_exists( 'atb_fs' ) ) {
                 if ( isset( $screen->post_type ) && $screen->post_type === 'animated-text-block' ) {
                     // dashboard shortcode copy function
                     wp_enqueue_style(
-                        'dashboard-post-css',
-                        ATB_DIR_URL . 'build/dashboard-post-css.css',
+                        'shortcode-style',
+                        ATB_DIR_URL . 'build/shortcode-style.css',
                         [],
                         ATB_VERSION
                     );
                     wp_enqueue_script(
-                        'dashboard-post-js',
-                        ATB_DIR_URL . 'build/dashboard-post.js',
+                        'shortcode-js',
+                        ATB_DIR_URL . 'build/shortcode-js.js',
                         [],
                         ATB_VERSION,
                         true
