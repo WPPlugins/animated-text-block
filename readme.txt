@@ -1,15 +1,15 @@
 === Animated Text Block – Add Typing and Looping Text Effects ===
-Contributors: bplugins, abuhayat, charlescormier, noornabi2, freemius
+Contributors: bplugins, abuhayat, charlescormier, noornabi2, freemius, farazi1
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: text block, animated text, text animation, text animation, animation text block
-Requires at least: 6.5+
+Requires at least: 6.2+
 Tested up to: 6.7.2
-Stable tag: 1.1.9
+Stable tag: 1.2.0
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-Animated Text Block – Add dynamic, customizable text animation to your WordPress site with ease.
+Animated Text Block – Add dynamic, customizable text animations to your WordPress site with ease.
 
 == Description ==
 
@@ -17,7 +17,7 @@ The #1 No-Code Animated Text Block Plugin – Trusted by 4000+ Websites Worldwid
 
 [**Animated Text Block**](https://bplugins.com/products/animated-text-block/) | [**Documentation**](https://bplugins.com/docs/animated-text-block/) | [**Pricing**](https://bplugins.com/products/animated-text-block/pricing/) | [**Support**](https://bplugins.com/support/) | [**Demo**](https://bplugins.com/products/animated-text-block/#demos)
 
-[**Animated Text Block**](https://bplugins.com/products/animated-text-block/) is a dynamic and customizable plugin that brings to your website content to life with stunning text animations. Easily create eye-catching headlines, catchy slogans, or dynamic messages with powerful animation controls, multiple themes, and unique effects. Perfect for grabbing attention and enhancing user engagement to your WordPress site.
+[**Animated Text Block**](https://bplugins.com/products/animated-text-block/) is a dynamic and customizable plugin that brings to your website content to life with stunning text animations. Easily create eye-catching headlines, catchy slogans, or dynamic messages with powerful animation controls, multiple themes, and unique effects. Perfect for grabbing attention and enhancing user engagement on your WordPress site.
 
 
 **[Buy The Pro](https://bplugins.com/products/animated-text-block/pricing "Buy Pro version")**
@@ -143,6 +143,9 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Changelog ==
+
+= 1.2.0 - 15 Jan 26 =
+* Added new information on this modern dashboard
 
 = 1.1.9 - 15 Nov 25 =
 * Freemius sdk latest version Update
